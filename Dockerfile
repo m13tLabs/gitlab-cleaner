@@ -3,7 +3,7 @@
 # glab comes from the official image instead of Alpine's package, which lags behind.
 FROM gitlab/glab:v1.135.0 AS glab
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 ARG BUILD_DATE
 ARG APP_VERSION=dev

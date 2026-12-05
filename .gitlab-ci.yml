@@ -11,7 +11,7 @@ include:
 
 lint:
   stage: test
-  image: alpine:3.24
+  image: alpine:3.25
   rules:
     - if: $CI_PIPELINE_SOURCE == "push" || $CI_PIPELINE_SOURCE == "merge_request_event"
   script:
